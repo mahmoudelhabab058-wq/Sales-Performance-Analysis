@@ -25,5 +25,5 @@ An interactive **Sales Performance Dashboard** designed to track key business me
 ---
 
 ## 🛠️ Tools Used
-* Excel (Data Cleaning, Modeling, Visualization & Dashboard Design)
-*
+* Excel (Data Cleaning, Modeling, PivotTable , Visualization & Dashboard Design)
+
